@@ -1,0 +1,11 @@
+Terminal 1 (To open localhost)
+cd sol-pec-project
+cd client
+npm install
+npm run dev
+
+Terminal 2
+cd sol-pec-project
+cd server
+npm install
+npm start
